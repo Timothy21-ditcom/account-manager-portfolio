@@ -1,0 +1,1044 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="light">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta
+    name="description"
+    content="Official portfolio of our Account Manager: Professional Accountant, Coursera Certified Microsoft Full-Stack Developer (Dec 2026), Excel/Accounting/Tax Instructor, and Part-Time Financial Consultant."
+  />
+  <meta name="theme-color" content="#7C3AED" />
+  <title>Timothy O. (Timco) | Account Manager &amp; Certified Microsoft Full-Stack Developer</title>
+
+  <!-- Web App Manifest & Vector Icon -->
+  <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
+  <link rel="manifest" href="/manifest.json" />
+
+  <!-- Modern Geometric Sans-Serif Font (Graceful Local Fallback Offline) -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link
+    rel="stylesheet"
+    href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap"
+  />
+
+  <!-- Modular Pure CSS Architecture (Zero External Frameworks) -->
+  <link rel="stylesheet" href="/css/variables.css" />
+  <link rel="stylesheet" href="/css/base.css" />
+  <link rel="stylesheet" href="/css/layout.css" />
+  <link rel="stylesheet" href="/css/components.css" />
+  <link rel="stylesheet" href="/css/sections.css" />
+</head>
+<body>
+  <!-- WCAG 2.1 AA Skip Navigation Link for Keyboard & Screen Reader Users -->
+  <a href="#main-content" class="skip-link">Skip to main content</a>
+
+  <!-- =======================================================================
+       SITE HEADER & MULTI-LEVEL ACCESSIBLE NAVIGATION BAR
+       Includes desktop dropdown sub-sections and mobile accordion drawer.
+       ======================================================================= -->
+  <header class="site-header" id="top" role="banner">
+    <div class="container header-inner">
+      <!-- Brand Monogram & Identity -->
+      <a href="#home" class="brand" aria-label="Timco Portfolio Home">
+        <span class="brand-mark" aria-hidden="true">TC</span>
+        <span class="brand-text">
+          <strong id="brand-name">Timothy O.</strong>
+          <small>Account Manager &amp; Full-Stack Dev</small>
+        </span>
+      </a>
+
+      <!-- Primary Navigation Bar with Sub-Sections -->
+      <nav class="primary-nav" id="primary-nav" aria-label="Primary Navigation">
+        <ul class="nav-list" role="menubar">
+          <!-- Home -->
+          <li class="nav-item" role="none">
+            <a href="#home" class="nav-link" role="menuitem">Home</a>
+          </li>
+
+          <!-- About Dropdown (with Sub-Sections) -->
+          <li class="nav-item has-dropdown" role="none">
+            <button
+              type="button"
+              class="nav-link nav-dropdown-toggle"
+              aria-expanded="false"
+              aria-haspopup="true"
+              aria-controls="submenu-about"
+              role="menuitem"
+            >
+              <span>About</span>
+              <svg class="chevron-icon" viewBox="0 0 20 20" fill="currentColor" aria-hidden="true">
+                <path fill-rule="evenodd" d="M5.23 7.21a.75.75 0 011.06.02L10 11.168l3.71-3.938a.75.75 0 111.08 1.04l-4.25 4.5a.75.75 0 01-1.08 0l-4.25-4.5a.75.75 0 01.02-1.06z" clip-rule="evenodd" />
+              </svg>
+            </button>
+            <ul class="dropdown-menu" id="submenu-about" role="menu" aria-label="About Sub-sections">
+              <li role="none">
+                <a href="#about-profile" class="dropdown-link" role="menuitem">
+                  <strong>Executive Profile</strong>
+                  <span>Account Manager &amp; Accountant bio</span>
+                </a>
+              </li>
+              <li role="none">
+                <a href="#about-credentials" class="dropdown-link" role="menuitem">
+                  <strong>Credentials &amp; Coursera Cert</strong>
+                  <span>Microsoft Full-Stack Developer (Dec 2026)</span>
+                </a>
+              </li>
+              <li role="none">
+                <a href="#about-skills" class="dropdown-link" role="menuitem">
+                  <strong>Core Competencies</strong>
+                  <span>Finance, Excel, Tax &amp; Engineering stack</span>
+                </a>
+              </li>
+            </ul>
+          </li>
+
+          <!-- Services Dropdown (with Sub-Sections) -->
+          <li class="nav-item has-dropdown" role="none">
+            <button
+              type="button"
+              class="nav-link nav-dropdown-toggle"
+              aria-expanded="false"
+              aria-haspopup="true"
+              aria-controls="submenu-services"
+              role="menuitem"
+            >
+              <span>Services</span>
+              <svg class="chevron-icon" viewBox="0 0 20 20" fill="currentColor" aria-hidden="true">
+                <path fill-rule="evenodd" d="M5.23 7.21a.75.75 0 011.06.02L10 11.168l3.71-3.938a.75.75 0 111.08 1.04l-4.25 4.5a.75.75 0 01-1.08 0l-4.25-4.5a.75.75 0 01.02-1.06z" clip-rule="evenodd" />
+              </svg>
+            </button>
+            <ul class="dropdown-menu" id="submenu-services" role="menu" aria-label="Services Sub-sections">
+              <li role="none">
+                <a href="#service-accounting" class="dropdown-link" role="menuitem">
+                  <strong>Accounting &amp; Bookkeeping</strong>
+                  <span>Part-time ledgers, IFRS &amp; reconciliations</span>
+                </a>
+              </li>
+              <li role="none">
+                <a href="#service-excel" class="dropdown-link" role="menuitem">
+                  <strong>Excel &amp; Financial Modeling</strong>
+                  <span>Dashboards, budgets &amp; automation</span>
+                </a>
+              </li>
+              <li role="none">
+                <a href="#service-tax" class="dropdown-link" role="menuitem">
+                  <strong>Tax Filing &amp; Advisory</strong>
+                  <span>VAT, WHT, PAYE &amp; Corporate Tax</span>
+                </a>
+              </li>
+              <li role="none">
+                <a href="#service-fullstack" class="dropdown-link" role="menuitem">
+                  <strong>Full-Stack Business Apps</strong>
+                  <span>Custom HTML/CSS/JS/Python tools</span>
+                </a>
+              </li>
+            </ul>
+          </li>
+
+          <!-- Training Dropdown (with Sub-Sections) -->
+          <li class="nav-item has-dropdown" role="none">
+            <button
+              type="button"
+              class="nav-link nav-dropdown-toggle"
+              aria-expanded="false"
+              aria-haspopup="true"
+              aria-controls="submenu-training"
+              role="menuitem"
+            >
+              <span>Training</span>
+              <svg class="chevron-icon" viewBox="0 0 20 20" fill="currentColor" aria-hidden="true">
+                <path fill-rule="evenodd" d="M5.23 7.21a.75.75 0 011.06.02L10 11.168l3.71-3.938a.75.75 0 111.08 1.04l-4.25 4.5a.75.75 0 01-1.08 0l-4.25-4.5a.75.75 0 01.02-1.06z" clip-rule="evenodd" />
+              </svg>
+            </button>
+            <ul class="dropdown-menu" id="submenu-training" role="menu" aria-label="Training Sub-sections">
+              <li role="none">
+                <a href="#course-excel" class="dropdown-link" role="menuitem">
+                  <strong>Excel Mastery</strong>
+                  <span>Formulas, XLOOKUP, Pivot &amp; Dashboards</span>
+                </a>
+              </li>
+              <li role="none">
+                <a href="#course-accounting" class="dropdown-link" role="menuitem">
+                  <strong>Applied Accounting</strong>
+                  <span>Double-entry, trial balances &amp; statements</span>
+                </a>
+              </li>
+              <li role="none">
+                <a href="#course-tax" class="dropdown-link" role="menuitem">
+                  <strong>Tax Practice &amp; Filing</strong>
+                  <span>Practical tax computations &amp; schedules</span>
+                </a>
+              </li>
+            </ul>
+          </li>
+
+          <!-- Portfolio Dropdown (with Sub-Sections) -->
+          <li class="nav-item has-dropdown" role="none">
+            <button
+              type="button"
+              class="nav-link nav-dropdown-toggle"
+              aria-expanded="false"
+              aria-haspopup="true"
+              aria-controls="submenu-portfolio"
+              role="menuitem"
+            >
+              <span>Portfolio</span>
+              <svg class="chevron-icon" viewBox="0 0 20 20" fill="currentColor" aria-hidden="true">
+                <path fill-rule="evenodd" d="M5.23 7.21a.75.75 0 011.06.02L10 11.168l3.71-3.938a.75.75 0 111.08 1.04l-4.25 4.5a.75.75 0 01-1.08 0l-4.25-4.5a.75.75 0 01.02-1.06z" clip-rule="evenodd" />
+              </svg>
+            </button>
+            <ul class="dropdown-menu" id="submenu-portfolio" role="menu" aria-label="Portfolio Sub-sections">
+              <li role="none">
+                <a href="#portfolio" class="dropdown-link" role="menuitem">
+                  <strong>Case Studies</strong>
+                  <span>Accounting, Excel &amp; Full-Stack work</span>
+                </a>
+              </li>
+              <li role="none">
+                <a href="#testimonials" class="dropdown-link" role="menuitem">
+                  <strong>Client Endorsements</strong>
+                  <span>Verified client &amp; student feedback</span>
+                </a>
+              </li>
+              <li role="none">
+                <a href="#estimator" class="dropdown-link" role="menuitem">
+                  <strong>Scope &amp; Fee Estimator</strong>
+                  <span>Interactive consultation planner</span>
+                </a>
+              </li>
+            </ul>
+          </li>
+
+          <!-- Contact Dropdown (with Sub-Sections) -->
+          <li class="nav-item has-dropdown" role="none">
+            <button
+              type="button"
+              class="nav-link nav-dropdown-toggle"
+              aria-expanded="false"
+              aria-haspopup="true"
+              aria-controls="submenu-contact"
+              role="menuitem"
+            >
+              <span>Contact</span>
+              <svg class="chevron-icon" viewBox="0 0 20 20" fill="currentColor" aria-hidden="true">
+                <path fill-rule="evenodd" d="M5.23 7.21a.75.75 0 011.06.02L10 11.168l3.71-3.938a.75.75 0 111.08 1.04l-4.25 4.5a.75.75 0 01-1.08 0l-4.25-4.5a.75.75 0 01.02-1.06z" clip-rule="evenodd" />
+              </svg>
+            </button>
+            <ul class="dropdown-menu dropdown-menu-right" id="submenu-contact" role="menu" aria-label="Contact Sub-sections">
+              <li role="none">
+                <a href="#contact-form-panel" class="dropdown-link" role="menuitem">
+                  <strong>Send Service Inquiry</strong>
+                  <span>Book part-time advisory or training</span>
+                </a>
+              </li>
+              <li role="none">
+                <a href="#contact-direct" class="dropdown-link" role="menuitem">
+                  <strong>Direct Email &amp; Phone</strong>
+                  <span>timco760@gmail.com &bull; 09032195989</span>
+                </a>
+              </li>
+              <li role="none">
+                <a href="#local-hub" class="dropdown-link" role="menuitem">
+                  <strong>Local Data &amp; Cache Hub</strong>
+                  <span>Inspect local SQLite &amp; browser cache</span>
+                </a>
+              </li>
+            </ul>
+          </li>
+        </ul>
+      </nav>
+
+      <!-- Header Utility Controls: Theme Switcher, Primary CTA & Mobile Toggle -->
+      <div class="header-actions">
+        <button
+          type="button"
+          class="icon-btn"
+          id="theme-toggle"
+          aria-label="Switch color theme"
+          title="Toggle Light / Dark Mode"
+        >
+          <svg class="icon-sun" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+            <circle cx="12" cy="12" r="4" />
+            <path d="M12 2v2m0 16v2M4.93 4.93l1.41 1.41m11.32 11.32l1.41 1.41M2 12h2m16 0h2M4.93 19.07l1.41-1.41m11.32-11.32l1.41-1.41" />
+          </svg>
+          <svg class="icon-moon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+            <path d="M21 12.79A9 9 0 1111.21 3 7 7 0 0021 12.79z" />
+          </svg>
+        </button>
+
+        <a href="#contact-form-panel" class="btn btn-primary btn-sm header-cta">
+          Book Consultation
+        </a>
+
+        <button
+          type="button"
+          class="mobile-menu-toggle"
+          id="mobile-menu-toggle"
+          aria-label="Open navigation menu"
+          aria-expanded="false"
+          aria-controls="primary-nav"
+        >
+          <span class="hamburger-bar" aria-hidden="true"></span>
+          <span class="hamburger-bar" aria-hidden="true"></span>
+          <span class="hamburger-bar" aria-hidden="true"></span>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <!-- =======================================================================
+       MAIN CONTENT (7 Distinct Accessible Sections)
+       ======================================================================= -->
+  <main id="main-content" tabindex="-1">
+    <!-- SECTION 1: HERO & EXECUTIVE OVERVIEW -->
+    <section class="section hero-section" id="home" aria-labelledby="hero-heading">
+      <div class="container hero-grid">
+        <div class="hero-copy">
+          <div class="hero-badge" role="status">
+            <span class="status-dot" aria-hidden="true"></span>
+            <span>Certified Microsoft Full-Stack Developer (Coursera &bull; Dec 2026)</span>
+          </div>
+
+          <h1 id="hero-heading" class="hero-title">
+            Precision <span class="text-accent">Account Management</span> Meets Modern Full-Stack Engineering.
+          </h1>
+
+          <p id="hero-summary" class="hero-subtitle">
+            Professional Accountant, newly appointed Account Manager, and Coursera-certified Microsoft Full-Stack Developer. Delivering part-time Accounting, Excel Automation, and Tax advisory—alongside practical executive training.
+          </p>
+
+          <div class="hero-actions">
+            <a href="#services" class="btn btn-primary btn-lg">Explore Part-Time Services</a>
+            <a href="#training" class="btn btn-outline btn-lg">Excel, Accounting &amp; Tax Classes</a>
+          </div>
+
+          <div class="hero-contact-strip" aria-label="Direct contact channels">
+            <a href="mailto:timco760@gmail.com" class="contact-chip">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+                <rect x="2" y="4" width="20" height="16" rx="2" />
+                <path d="M22 6l-10 7L2 6" />
+              </svg>
+              <span>timco760@gmail.com</span>
+            </a>
+            <a href="tel:09032195989" class="contact-chip">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+                <path d="M22 16.92v3a2 2 0 01-2.18 2 19.79 19.79 0 01-8.63-3.07 19.5 19.5 0 01-6-6 19.79 19.79 0 01-3.07-8.67A2 2 0 014.11 2h3a2 2 0 012 1.72 12.84 12.84 0 00.7 2.81 2 2 0 01-.45 2.11L8.09 9.91a16 16 0 006 6l1.27-1.27a2 2 0 012.11-.45 12.84 12.84 0 002.81.7A2 2 0 0122 16.92z" />
+              </svg>
+              <span>09032195989</span>
+            </a>
+          </div>
+        </div>
+
+        <!-- Executive Dual-Domain Visual Profile Card -->
+        <aside class="hero-visual" aria-label="Executive Dual Capability Summary">
+          <div class="executive-card">
+            <div class="executive-card-header">
+              <div class="executive-avatar" aria-hidden="true">TC</div>
+              <div>
+                <h2 class="executive-name" id="hero-profile-name">Timothy O. (Timco)</h2>
+                <p class="executive-role">Account Manager &bull; Professional Accountant</p>
+              </div>
+              <span class="verified-pill">Verified 2026</span>
+            </div>
+
+            <div class="credential-spotlight">
+              <span class="spotlight-kicker">Latest Credential &bull; December 2026</span>
+              <strong>Microsoft Full-Stack Developer</strong>
+              <p>Professional Certificate via Coursera &mdash; HTML5, CSS3, JavaScript, Python &amp; SQL Systems</p>
+            </div>
+
+            <div class="pillar-grid" aria-label="Core practice areas">
+              <div class="pillar-box">
+                <span class="pillar-label">Finance</span>
+                <strong>Accounting &amp; IFRS</strong>
+                <small>Ledgers, Reporting &amp; Audit</small>
+              </div>
+              <div class="pillar-box">
+                <span class="pillar-label">Analytics</span>
+                <strong>Excel Modeling</strong>
+                <small>KPI Dashboards &amp; Automation</small>
+              </div>
+              <div class="pillar-box">
+                <span class="pillar-label">Compliance</span>
+                <strong>Tax Advisory</strong>
+                <small>VAT, WHT, PAYE &amp; CIT</small>
+              </div>
+              <div class="pillar-box">
+                <span class="pillar-label">Education</span>
+                <strong>Live Training</strong>
+                <small>1-on-1 &amp; Corporate Cohorts</small>
+              </div>
+            </div>
+
+            <div class="executive-card-footer">
+              <span class="cache-badge" id="hero-cache-status" role="status" aria-live="polite">
+                Local Cache Ready
+              </span>
+              <a href="#estimator" class="text-link">Estimate a Project &rarr;</a>
+            </div>
+          </div>
+        </aside>
+      </div>
+
+      <!-- Executive Metrics Bar -->
+      <div class="container">
+        <div class="metrics-bar" id="hero-metrics" aria-label="Key highlights">
+          <!-- Dynamically hydrated by renderer.js with static fallback -->
+          <div class="metric-item">
+            <strong>100%</strong>
+            <span>IFRS &amp; Tax Filing Accuracy Focus</span>
+          </div>
+          <div class="metric-item">
+            <strong>Dec 2026</strong>
+            <span>Microsoft Full-Stack Certified</span>
+          </div>
+          <div class="metric-item">
+            <strong>3 Pillars</strong>
+            <span>Accounting, Excel &amp; Tax Advisory</span>
+          </div>
+          <div class="metric-item">
+            <strong>Part-Time</strong>
+            <span>Flexible External Client Support</span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- SECTION 2: ABOUT, CREDENTIALS & SKILLS MATRIX -->
+    <section class="section section-alt" id="about" aria-labelledby="about-heading">
+      <div class="container">
+        <div class="section-header">
+          <span class="section-eyebrow">Section 01 &bull; Executive Profile</span>
+          <h2 id="about-heading" class="section-title">About &amp; Dual-Discipline Credentials</h2>
+          <p class="section-lead">
+            Combining corporate financial stewardship as an Account Manager with newly certified full-stack engineering capability.
+          </p>
+        </div>
+
+        <!-- Sub-section 2A: Biography & Value Proposition -->
+        <div class="about-grid" id="about-profile">
+          <div class="about-narrative card">
+            <h3>Financial Rigor + Software Engineering</h3>
+            <div id="about-bio-container">
+              <p>
+                As a Professional Accountant and Account Manager, I manage client portfolios, statutory financial reporting, internal controls, and strategic advisory with uncompromising accuracy and ethical governance.
+              </p>
+              <p>
+                In December 2026, I completed the Microsoft Full-Stack Developer Professional Certificate via Coursera&mdash;equipping me to design and deploy custom financial applications, automated reporting portals, and data-driven business software.
+              </p>
+              <p>
+                Beyond my primary role, I teach Excel, Accounting, and Tax, and deliver high-trust part-time external client services for organizations requiring dependable financial and spreadsheet support.
+              </p>
+            </div>
+            <div class="about-highlights">
+              <div class="highlight-item">
+                <strong>Part-Time Advisory</strong>
+                <span>Structured engagements designed to fit SME budgets without full-time overhead.</span>
+              </div>
+              <div class="highlight-item">
+                <strong>Practical Instruction</strong>
+                <span>Hands-on coaching rooted in real general ledgers, live spreadsheets, and tax schedules.</span>
+              </div>
+            </div>
+          </div>
+
+          <!-- Sub-section 2B: Credentials & Coursera Certification -->
+          <div class="credentials-column" id="about-credentials">
+            <h3 class="subsection-heading">Certifications &amp; Professional Track</h3>
+            <div id="credentials-list" class="stack-md">
+              <!-- Populated dynamically from local SQLite API / cache -->
+            </div>
+          </div>
+        </div>
+
+        <!-- Sub-section 2C: Categorized Competency Matrix -->
+        <div class="skills-block" id="about-skills">
+          <div class="subsection-bar">
+            <h3 class="subsection-heading">Core Competency Matrix</h3>
+            <span class="pill-note">Finance &bull; Excel &bull; Tax &bull; Full-Stack</span>
+          </div>
+          <div id="skills-grid" class="three-col-grid">
+            <!-- Populated dynamically by renderer.js -->
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- SECTION 3: PART-TIME CLIENT SERVICES -->
+    <section class="section" id="services" aria-labelledby="services-heading">
+      <div class="container">
+        <div class="section-header">
+          <span class="section-eyebrow">Section 02 &bull; External Client Services</span>
+          <h2 id="services-heading" class="section-title">Part-Time Accounting, Excel, Tax &amp; Full-Stack Services</h2>
+          <p class="section-lead">
+            Available for external clients on a flexible part-time retainer, hourly, or fixed-scope project basis—delivered with corporate accountability.
+          </p>
+        </div>
+
+        <div id="services-grid" class="two-col-grid">
+          <!-- Rendered with anchor IDs: #service-accounting, #service-excel, #service-tax, #service-fullstack -->
+        </div>
+
+        <!-- Engagement Process Strip -->
+        <div class="process-strip" aria-label="Client engagement workflow">
+          <div class="process-step">
+            <span class="step-num">01</span>
+            <div>
+              <strong>Discovery &amp; Scope</strong>
+              <p>Review books, spreadsheets, or tax deadlines and agree clear deliverables.</p>
+            </div>
+          </div>
+          <div class="process-step">
+            <span class="step-num">02</span>
+            <div>
+              <strong>Structured Execution</strong>
+              <p>Reconciled ledgers, dynamic models, or clean code delivered on schedule.</p>
+            </div>
+          </div>
+          <div class="process-step">
+            <span class="step-num">03</span>
+            <div>
+              <strong>Review &amp; Handover</strong>
+              <p>Walkthrough call, documentation pack, and ongoing part-time support.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- SECTION 4: TEACHING & TRAINING ACADEMY (EXCEL, ACCOUNTING & TAX) -->
+    <section class="section section-alt" id="training" aria-labelledby="training-heading">
+      <div class="container">
+        <div class="section-header">
+          <span class="section-eyebrow">Section 03 &bull; Education &amp; Coaching</span>
+          <h2 id="training-heading" class="section-title">Excel, Accounting &amp; Tax Training Academy</h2>
+          <p class="section-lead">
+            Practical, job-ready instruction for individuals, finance graduates, business owners, and corporate teams—available in evening/weekend cohorts or private 1-on-1 sessions.
+          </p>
+        </div>
+
+        <!-- Track Filter Tabs -->
+        <div class="filter-bar" role="tablist" aria-label="Filter training programs">
+          <button type="button" class="filter-btn active" role="tab" aria-selected="true" data-course-filter="all">
+            All Courses
+          </button>
+          <button type="button" class="filter-btn" role="tab" aria-selected="false" data-course-filter="excel-training">
+            Excel Mastery
+          </button>
+          <button type="button" class="filter-btn" role="tab" aria-selected="false" data-course-filter="accounting-training">
+            Accounting
+          </button>
+          <button type="button" class="filter-btn" role="tab" aria-selected="false" data-course-filter="tax-training">
+            Tax Practice
+          </button>
+        </div>
+
+        <div id="courses-grid" class="three-col-grid">
+          <!-- Populated dynamically with anchors #course-excel, #course-accounting, #course-tax -->
+        </div>
+      </div>
+    </section>
+
+    <!-- SECTION 5: PORTFOLIO CASE STUDIES & CLIENT TESTIMONIALS -->
+    <section class="section" id="portfolio" aria-labelledby="portfolio-heading">
+      <div class="container">
+        <div class="section-header">
+          <span class="section-eyebrow">Section 04 &bull; Proven Outcomes</span>
+          <h2 id="portfolio-heading" class="section-title">Portfolio &amp; Case Studies</h2>
+          <p class="section-lead">
+            Selected client engagements, Excel financial models, training initiatives, and full-stack software deliverables.
+          </p>
+        </div>
+
+        <!-- Project Category Filter -->
+        <div class="filter-bar" role="group" aria-label="Filter portfolio case studies">
+          <button type="button" class="filter-btn active" data-project-filter="All">All Work</button>
+          <button type="button" class="filter-btn" data-project-filter="Accounting & Tax">Accounting &amp; Tax</button>
+          <button type="button" class="filter-btn" data-project-filter="Excel Models">Excel Models</button>
+          <button type="button" class="filter-btn" data-project-filter="Full-Stack Engineering">Full-Stack Engineering</button>
+        </div>
+
+        <div id="projects-grid" class="two-col-grid">
+          <!-- Populated dynamically by renderer.js -->
+        </div>
+
+        <!-- Sub-section: Client & Student Endorsements -->
+        <div class="testimonials-block" id="testimonials">
+          <div class="subsection-bar">
+            <h3 class="subsection-heading">Client &amp; Student Endorsements</h3>
+            <span class="pill-note">Verified Advisory &amp; Training Feedback</span>
+          </div>
+          <div id="testimonials-grid" class="three-col-grid">
+            <!-- Populated dynamically by renderer.js -->
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- SECTION 6: INTERACTIVE SCOPE & ENGAGEMENT ESTIMATOR -->
+    <section class="section section-alt" id="estimator" aria-labelledby="estimator-heading">
+      <div class="container">
+        <div class="section-header">
+          <span class="section-eyebrow">Section 05 &bull; Interactive Planning Tool</span>
+          <h2 id="estimator-heading" class="section-title">Part-Time Service &amp; Training Scope Estimator</h2>
+          <p class="section-lead">
+            Configure your accounting, Excel, tax, training, or full-stack need to preview indicative timelines, deliverables, and save estimates directly in your browser's local storage.
+          </p>
+        </div>
+
+        <div class="estimator-grid">
+          <!-- Estimator Controls -->
+          <form id="estimator-form" class="card estimator-controls" novalidate>
+            <div class="form-group">
+              <label for="est-service">Primary Service or Training Track</label>
+              <select id="est-service" name="service">
+                <option value="accounting">Part-Time Accounting &amp; Bookkeeping</option>
+                <option value="excel">Excel Financial Model / Dashboard Automation</option>
+                <option value="tax">Tax Computation, Filing &amp; Compliance Advisory</option>
+                <option value="training">Excel, Accounting or Tax Training Cohort / Coaching</option>
+                <option value="fullstack">Full-Stack Web App (HTML/CSS/JS/Python)</option>
+              </select>
+            </div>
+
+            <div class="form-group">
+              <label for="est-scale">Organization Size / Scope Complexity</label>
+              <select id="est-scale" name="scale">
+                <option value="individual">Individual / Freelancer / Solo Learner</option>
+                <option value="sme" selected>Small-to-Medium Business (SME)</option>
+                <option value="corporate">Corporate Team / Multi-Branch Entity</option>
+              </select>
+            </div>
+
+            <div class="form-group">
+              <label for="est-urgency">Preferred Turnaround / Schedule</label>
+              <select id="est-urgency" name="urgency">
+                <option value="standard" selected>Standard Schedule</option>
+                <option value="priority">Priority / Express Deadline</option>
+                <option value="retainer">Ongoing Monthly Part-Time Retainer</option>
+              </select>
+            </div>
+
+            <fieldset class="checkbox-fieldset">
+              <legend>Optional Value-Add Modules</legend>
+              <label class="checkbox-label">
+                <input type="checkbox" name="addons" value="handover" checked />
+                <span>Executive walkthrough &amp; SOP documentation</span>
+              </label>
+              <label class="checkbox-label">
+                <input type="checkbox" name="addons" value="audit-pack" />
+                <span>Audit-ready supporting schedule &amp; reconciliation pack</span>
+              </label>
+              <label class="checkbox-label">
+                <input type="checkbox" name="addons" value="staff-coaching" />
+                <span>Hands-on staff handover training (2-hour session)</span>
+              </label>
+            </fieldset>
+
+            <div class="estimator-actions">
+              <button type="button" id="save-estimate-btn" class="btn btn-secondary">
+                Save Estimate Locally
+              </button>
+              <button type="button" id="apply-estimate-btn" class="btn btn-primary">
+                Attach to Inquiry Form
+              </button>
+            </div>
+          </form>
+
+          <!-- Live Calculation Output & Locally Saved Estimates -->
+          <div class="estimator-results-col">
+            <div class="card estimator-output" aria-live="polite">
+              <div class="output-header">
+                <span class="pill-note">Live Scope Preview</span>
+                <strong id="est-badge" class="badge badge-emerald">Recommended Plan</strong>
+              </div>
+              <h3 id="est-title">Part-Time Accounting &amp; Bookkeeping (SME)</h3>
+              <div class="output-kpis">
+                <div class="output-kpi">
+                  <span>Estimated Timeline</span>
+                  <strong id="est-timeline">5 - 7 Business Days</strong>
+                </div>
+                <div class="output-kpi">
+                  <span>Engagement Effort</span>
+                  <strong id="est-hours">12 - 18 Hours / Month</strong>
+                </div>
+              </div>
+              <div class="output-deliverables">
+                <h4>Included Deliverables</h4>
+                <ul id="est-deliverables-list" class="check-list"></ul>
+              </div>
+              <p class="form-hint">
+                Final engagement fees are confirmed transparently after reviewing source records or syllabus goals.
+              </p>
+            </div>
+
+            <!-- Locally Stored Estimates Drawer -->
+            <div class="card saved-estimates-card">
+              <div class="subsection-bar">
+                <h4>Saved Local Estimates</h4>
+                <button type="button" id="clear-estimates-btn" class="link-danger">Clear Saved</button>
+              </div>
+              <div id="saved-estimates-list" class="saved-list">
+                <p class="empty-state">No estimates saved yet. Click "Save Estimate Locally" to store one in browser storage.</p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- SECTION 7: CONTACT, BOOKING & LOCAL STORAGE / CACHE DIAGNOSTICS HUB -->
+    <section class="section" id="contact" aria-labelledby="contact-heading">
+      <div class="container">
+        <div class="section-header">
+          <span class="section-eyebrow">Section 06 &bull; Get In Touch</span>
+          <h2 id="contact-heading" class="section-title">Contact, Bookings &amp; Local Data Hub</h2>
+          <p class="section-lead">
+            Reach out directly for part-time Accounting, Excel, Tax, Full-Stack projects, or corporate/individual training. Inquiries persist locally in SQLite3 and browser storage.
+          </p>
+        </div>
+
+        <div class="contact-grid">
+          <!-- Sub-section 7A: Direct Contact Information -->
+          <aside class="contact-info-col" id="contact-direct" aria-label="Direct Contact Details">
+            <div class="card contact-card">
+              <h3>Direct Contact Channels</h3>
+              <p>
+                Prefer a quick call or direct email? Reach out directly and expect a structured professional response within 24 hours.
+              </p>
+
+              <div class="direct-channel">
+                <div class="channel-icon" aria-hidden="true">
+                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                    <rect x="2" y="4" width="20" height="16" rx="2" />
+                    <path d="M22 6l-10 7L2 6" />
+                  </svg>
+                </div>
+                <div class="channel-body">
+                  <span class="channel-label">Official Email</span>
+                  <a href="mailto:timco760@gmail.com" class="channel-value">timco760@gmail.com</a>
+                </div>
+                <button type="button" class="btn-copy" data-copy="timco760@gmail.com" aria-label="Copy email address">
+                  Copy
+                </button>
+              </div>
+
+              <div class="direct-channel">
+                <div class="channel-icon" aria-hidden="true">
+                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                    <path d="M22 16.92v3a2 2 0 01-2.18 2 19.79 19.79 0 01-8.63-3.07 19.5 19.5 0 01-6-6 19.79 19.79 0 01-3.07-8.67A2 2 0 014.11 2h3a2 2 0 012 1.72 12.84 12.84 0 00.7 2.81 2 2 0 01-.45 2.11L8.09 9.91a16 16 0 006 6l1.27-1.27a2 2 0 012.11-.45 12.84 12.84 0 002.81.7A2 2 0 0122 16.92z" />
+                  </svg>
+                </div>
+                <div class="channel-body">
+                  <span class="channel-label">Direct Phone / WhatsApp</span>
+                  <a href="tel:09032195989" class="channel-value">09032195989</a>
+                </div>
+                <button type="button" class="btn-copy" data-copy="09032195989" aria-label="Copy phone number">
+                  Copy
+                </button>
+              </div>
+
+              <div class="availability-box">
+                <h4>Availability Schedule</h4>
+                <ul>
+                  <li><strong>Account Management:</strong> Core Corporate Role</li>
+                  <li><strong>Part-Time Client Services:</strong> Evenings &amp; Weekends</li>
+                  <li><strong>Excel, Accounting &amp; Tax Classes:</strong> Scheduled Cohorts &amp; 1-on-1</li>
+                </ul>
+              </div>
+            </div>
+          </aside>
+
+          <!-- Sub-section 7B: Client Service Inquiry Form (Auto-Draft + Local SQLite Persistence) -->
+          <div class="card contact-form-card" id="contact-form-panel">
+            <div class="subsection-bar">
+              <h3>Send a Service or Consultation Inquiry</h3>
+              <span id="draft-status" class="pill-note" aria-live="polite">Draft auto-save active</span>
+            </div>
+
+            <form id="inquiry-form" novalidate>
+              <div class="form-row">
+                <div class="form-group">
+                  <label for="inq-name">Full Name <span aria-hidden="true">*</span></label>
+                  <input type="text" id="inq-name" name="full_name" required autocomplete="name" placeholder="e.g., Adewale Johnson" />
+                  <span class="field-error" id="err-inq-name" role="alert"></span>
+                </div>
+
+                <div class="form-group">
+                  <label for="inq-email">Email Address <span aria-hidden="true">*</span></label>
+                  <input type="email" id="inq-email" name="email" required autocomplete="email" placeholder="you@company.com" />
+                  <span class="field-error" id="err-inq-email" role="alert"></span>
+                </div>
+              </div>
+
+              <div class="form-row">
+                <div class="form-group">
+                  <label for="inq-phone">Phone Number</label>
+                  <input type="tel" id="inq-phone" name="phone" autocomplete="tel" placeholder="e.g., 0903..." />
+                </div>
+
+                <div class="form-group">
+                  <label for="inq-org">Company / Organization</label>
+                  <input type="text" id="inq-org" name="organization" autocomplete="organization" placeholder="Optional" />
+                </div>
+              </div>
+
+              <div class="form-row">
+                <div class="form-group">
+                  <label for="inq-service">Service Area</label>
+                  <select id="inq-service" name="service_category">
+                    <option value="Accounting & Bookkeeping">Accounting &amp; Bookkeeping (Part-Time)</option>
+                    <option value="Excel Automation & Financial Modeling">Excel Automation &amp; Financial Modeling</option>
+                    <option value="Tax Computation, Filing & Advisory">Tax Computation, Filing &amp; Advisory</option>
+                    <option value="Excel, Accounting & Tax Training">Excel, Accounting &amp; Tax Training</option>
+                    <option value="Full-Stack Business Web Application">Full-Stack Business Web Application</option>
+                    <option value="General Consultation">General Account Management Inquiry</option>
+                  </select>
+                </div>
+
+                <div class="form-group">
+                  <label for="inq-engagement">Engagement Type</label>
+                  <select id="inq-engagement" name="engagement_type">
+                    <option value="Part-Time Monthly Retainer">Part-Time Monthly Retainer</option>
+                    <option value="One-Off Project">One-Off Project</option>
+                    <option value="Training Cohort / 1-on-1 Coaching">Training Cohort / 1-on-1 Coaching</option>
+                    <option value="Advisory Call">Initial Advisory Call</option>
+                  </select>
+                </div>
+              </div>
+
+              <div class="form-group">
+                <label for="inq-scope">Attached Scope Estimate (Optional)</label>
+                <input type="text" id="inq-scope" name="estimated_scope" placeholder="Use the Estimator above or enter target timeline" />
+              </div>
+
+              <div class="form-group">
+                <label for="inq-message">Project Details or Questions <span aria-hidden="true">*</span></label>
+                <textarea id="inq-message" name="message" rows="4" required placeholder="Describe your accounting records, Excel workbook goals, tax filing deadlines, or training needs..."></textarea>
+                <span class="field-error" id="err-inq-message" role="alert"></span>
+              </div>
+
+              <div class="form-actions">
+                <button type="submit" class="btn btn-primary btn-lg" id="inquiry-submit-btn">
+                  Submit Inquiry Locally
+                </button>
+                <button type="button" class="btn btn-ghost" id="inquiry-reset-btn">
+                  Clear Draft
+                </button>
+              </div>
+            </form>
+          </div>
+        </div>
+
+        <!-- Sub-section 7C: Local Data Persistence & Multi-Layer Cache Diagnostics Hub -->
+        <div class="card local-hub" id="local-hub">
+          <div class="local-hub-header">
+            <div>
+              <span class="section-eyebrow">Management Verification Panel</span>
+              <h3>Local Storage &amp; Multi-Layer Cache Diagnostics</h3>
+              <p class="form-hint">
+                Live transparency into local SQLite3 persistence, browser <code>localStorage</code>, Service Worker offline caching, and Python server TTL/ETag cache efficiency.
+              </p>
+            </div>
+            <div class="local-hub-controls">
+              <button type="button" class="btn btn-secondary btn-sm" id="refresh-diagnostics-btn">
+                Refresh Stats
+              </button>
+              <button type="button" class="btn btn-outline btn-sm" id="clear-all-cache-btn">
+                Clear Client &amp; Server Cache
+              </button>
+            </div>
+          </div>
+
+          <div class="diagnostics-grid" aria-live="polite">
+            <div class="diag-tile">
+              <span>Data Source</span>
+              <strong id="diag-data-source">Loading...</strong>
+              <small id="diag-storage-engine">SQLite3 + LocalStorage</small>
+            </div>
+            <div class="diag-tile">
+              <span>Server Cache Hit Rate</span>
+              <strong id="diag-hit-rate">--%</strong>
+              <small id="diag-hits-misses">Hits: 0 / Misses: 0</small>
+            </div>
+            <div class="diag-tile">
+              <span>Service Worker (Offline)</span>
+              <strong id="diag-sw-status">Checking...</strong>
+              <small>Static Cache-First + API SWR</small>
+            </div>
+            <div class="diag-tile">
+              <span>Logged Local Records</span>
+              <strong id="diag-record-counts">0 Inquiries &bull; 0 Enrollments</strong>
+              <small>Stored in data/portfolio.db</small>
+            </div>
+          </div>
+
+          <!-- Recent Logged Inquiries & Enrollments Tabs -->
+          <div class="records-section">
+            <div class="records-tabs" role="tablist" aria-label="Local database records">
+              <button type="button" class="filter-btn active" role="tab" aria-selected="true" data-records-tab="inquiries">
+                Recent Client Inquiries
+              </button>
+              <button type="button" class="filter-btn" role="tab" aria-selected="false" data-records-tab="enrollments">
+                Recent Training Enrollments
+              </button>
+            </div>
+            <div id="local-records-container" class="records-list">
+              <p class="empty-state">Loading locally persisted records...</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- =======================================================================
+       ACCESSIBLE FOOTER
+       ======================================================================= -->
+  <footer class="site-footer" role="contentinfo">
+    <div class="container footer-grid">
+      <div class="footer-brand">
+        <div class="brand">
+          <span class="brand-mark" aria-hidden="true">TC</span>
+          <span class="brand-text">
+            <strong>Timothy O. (Timco)</strong>
+            <small>Account Manager &amp; Certified Microsoft Full-Stack Developer</small>
+          </span>
+        </div>
+        <p>
+          Delivering institutional accounting discipline, automated Excel financial systems, reliable tax advisory, and clean full-stack web engineering built exclusively with HTML, CSS, JavaScript, and Python.
+        </p>
+      </div>
+
+      <div class="footer-col">
+        <h4>Navigation</h4>
+        <ul>
+          <li><a href="#about-profile">Executive Profile</a></li>
+          <li><a href="#about-credentials">Coursera Certification</a></li>
+          <li><a href="#portfolio">Case Studies</a></li>
+          <li><a href="#estimator">Scope Estimator</a></li>
+        </ul>
+      </div>
+
+      <div class="footer-col">
+        <h4>Services &amp; Training</h4>
+        <ul>
+          <li><a href="#service-accounting">Accounting &amp; Bookkeeping</a></li>
+          <li><a href="#service-excel">Excel Financial Modeling</a></li>
+          <li><a href="#service-tax">Tax Filing &amp; Advisory</a></li>
+          <li><a href="#training">Excel, Accounting &amp; Tax Classes</a></li>
+        </ul>
+      </div>
+
+      <div class="footer-col">
+        <h4>Direct Contact</h4>
+        <ul>
+          <li><a href="mailto:timco760@gmail.com">timco760@gmail.com</a></li>
+          <li><a href="tel:09032195989">09032195989</a></li>
+          <li><a href="#contact-form-panel">Book Part-Time Service</a></li>
+          <li><a href="#local-hub">Local Storage &amp; Cache Status</a></li>
+        </ul>
+      </div>
+    </div>
+
+    <div class="container footer-bottom">
+      <p>&copy; <span id="footer-year">2026</span> Timothy O. (Timco) &mdash; Account Manager Portfolio. Built with pure HTML5, CSS3, Vanilla JS &amp; Python 3.</p>
+      <a href="#top" class="back-to-top">Back to top &uarr;</a>
+    </div>
+  </footer>
+
+  <!-- =======================================================================
+       MODAL 1: CASE STUDY DETAIL DIALOG
+       ======================================================================= -->
+  <div class="modal-backdrop" id="case-study-modal" role="dialog" aria-modal="true" aria-labelledby="modal-project-title" hidden>
+    <div class="modal-dialog">
+      <div class="modal-header">
+        <div>
+          <span class="badge badge-navy" id="modal-project-category">Category</span>
+          <h3 id="modal-project-title">Project Title</h3>
+          <p id="modal-project-client" class="modal-subtitle"></p>
+        </div>
+        <button type="button" class="modal-close" data-close-modal aria-label="Close case study dialog">&times;</button>
+      </div>
+      <div class="modal-body" id="modal-project-body"></div>
+      <div class="modal-footer">
+        <a href="#contact-form-panel" class="btn btn-primary" data-close-modal>Discuss a Similar Engagement</a>
+        <button type="button" class="btn btn-outline" data-close-modal>Close</button>
+      </div>
+    </div>
+  </div>
+
+  <!-- =======================================================================
+       MODAL 2: TRAINING ENROLLMENT / SYLLABUS REQUEST DIALOG
+       ======================================================================= -->
+  <div class="modal-backdrop" id="enrollment-modal" role="dialog" aria-modal="true" aria-labelledby="modal-enroll-title" hidden>
+    <div class="modal-dialog">
+      <div class="modal-header">
+        <div>
+          <span class="badge badge-emerald">Training Academy</span>
+          <h3 id="modal-enroll-title">Enroll in Course</h3>
+          <p id="modal-enroll-subtitle" class="modal-subtitle">Reserve a seat or request the detailed PDF syllabus.</p>
+        </div>
+        <button type="button" class="modal-close" data-close-modal aria-label="Close enrollment dialog">&times;</button>
+      </div>
+      <form id="enrollment-form" class="modal-body" novalidate>
+        <input type="hidden" id="enroll-course-id" name="course_id" />
+        <input type="hidden" id="enroll-course-title" name="course_title" />
+
+        <div class="form-group">
+          <label for="enroll-name">Full Name <span aria-hidden="true">*</span></label>
+          <input type="text" id="enroll-name" name="student_name" required placeholder="Your full name" />
+          <span class="field-error" id="err-enroll-name" role="alert"></span>
+        </div>
+
+        <div class="form-row">
+          <div class="form-group">
+            <label for="enroll-email">Email Address <span aria-hidden="true">*</span></label>
+            <input type="email" id="enroll-email" name="email" required placeholder="you@example.com" />
+            <span class="field-error" id="err-enroll-email" role="alert"></span>
+          </div>
+          <div class="form-group">
+            <label for="enroll-phone">Phone / WhatsApp</label>
+            <input type="tel" id="enroll-phone" name="phone" placeholder="0903..." />
+          </div>
+        </div>
+
+        <div class="form-row">
+          <div class="form-group">
+            <label for="enroll-format">Preferred Delivery Format</label>
+            <select id="enroll-format" name="preferred_format">
+              <option value="Live Online Cohort">Live Online Cohort (Evening/Weekend)</option>
+              <option value="Private 1-on-1 Coaching">Private 1-on-1 Coaching</option>
+              <option value="Corporate Team Workshop">Corporate Team Workshop</option>
+            </select>
+          </div>
+          <div class="form-group">
+            <label for="enroll-level">Current Experience Level</label>
+            <select id="enroll-level" name="experience_level">
+              <option value="Beginner">Beginner</option>
+              <option value="Intermediate">Intermediate</option>
+              <option value="Advanced / Team Lead">Advanced / Team Lead</option>
+            </select>
+          </div>
+        </div>
+
+        <div class="form-group">
+          <label for="enroll-notes">Learning Goals or Team Size</label>
+          <textarea id="enroll-notes" name="notes" rows="3" placeholder="Tell us what you want to achieve with Excel, Accounting, or Tax..."></textarea>
+        </div>
+
+        <div class="modal-footer modal-footer-inline">
+          <button type="submit" class="btn btn-primary" id="enroll-submit-btn">Confirm Enrollment Request</button>
+          <button type="button" class="btn btn-outline" data-close-modal>Cancel</button>
+        </div>
+      </form>
+    </div>
+  </div>
+
+  <!-- Accessible Live Region for Non-Intrusive Toast Feedback -->
+  <div id="toast-region" class="toast-region" role="status" aria-live="polite" aria-atomic="true"></div>
+
+  <!-- Modular Vanilla JavaScript (ES6 Modules — Zero External Dependencies) -->
+  <script type="module" src="/js/app.js"></script>
+</body>
+</html>

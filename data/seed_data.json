@@ -1,0 +1,293 @@
+{
+  "profile": {
+    "full_name": "Timothy O. (Timco)",
+    "title": "Account Manager & Certified Microsoft Full-Stack Developer",
+    "tagline": "Bridging Institutional Financial Governance, Tax Advisory, Excel Automation, and Modern Full-Stack Engineering.",
+    "summary": "Professional Accountant and newly appointed Account Manager with end-to-end expertise in financial reporting, tax compliance, Excel modeling, and full-stack software development. Freshly certified in December 2026 through Coursera as a Microsoft Full-Stack Developer, combining rigorous financial controls with scalable digital systems.",
+    "bio_paragraphs": [
+      "As a Professional Accountant and Account Manager, I manage client portfolios, statutory financial reporting, internal controls, and strategic advisory with uncompromising accuracy and ethical governance.",
+      "In December 2026, I completed the Microsoft Full-Stack Developer Professional Certificate via Coursera—equipping me to design and deploy custom financial applications, automated reporting portals, and data-driven business software using clean engineering standards.",
+      "Beyond my core Account Management role, I teach practical Excel, Accounting, and Tax to aspiring professionals and corporate teams, and deliver part-time consulting engagements for businesses seeking reliable accounting, spreadsheet automation, and tax compliance support."
+    ],
+    "email": "timco760@gmail.com",
+    "phone": "09032195989",
+    "availability": "Available for Part-Time Client Engagements & Evening/Weekend Training",
+    "location": "Remote & On-Site Advisory",
+    "certification_highlight": {
+      "title": "Microsoft Full-Stack Developer Professional Certificate",
+      "issuer": "Microsoft via Coursera",
+      "completed": "December 2026",
+      "status": "Verified Completion",
+      "focus": "Front-End Architecture, Back-End APIs, Database Systems, Security & Cloud-Ready Deployment"
+    },
+    "metrics": [
+      { "value": "100%", "label": "IFRS & Tax Filing Accuracy Focus" },
+      { "value": "Dec 2026", "label": "Microsoft Full-Stack Certified" },
+      { "value": "3 Pillars", "label": "Accounting, Excel & Tax Advisory" },
+      { "value": "Part-Time", "label": "Flexible External Client Support" }
+    ]
+  },
+  "credentials": [
+    {
+      "id": "cred-ms-fullstack",
+      "category": "Technology Certification",
+      "title": "Microsoft Full-Stack Developer Professional Certificate",
+      "institution": "Microsoft / Coursera",
+      "period": "Completed December 2026",
+      "description": "Comprehensive full-stack software engineering credential covering semantic web UI/UX, modular JavaScript, backend server design, relational databases, REST APIs, caching, security best practices, and deployment architecture.",
+      "featured": true
+    },
+    {
+      "id": "cred-accounting",
+      "category": "Finance & Accounting",
+      "title": "Professional Accounting & Account Management Practice",
+      "institution": "Corporate Financial Management & Advisory",
+      "period": "Active Practice",
+      "description": "Specialized in general ledger stewardship, IFRS-compliant financial statements, management accounts, account reconciliation, client relationship management, and internal control compliance.",
+      "featured": true
+    },
+    {
+      "id": "cred-tax-excel",
+      "category": "Taxation & Analytics",
+      "title": "Tax Compliance, Financial Modeling & Excel Instruction",
+      "institution": "Independent Advisory & Training Practice",
+      "period": "Ongoing",
+      "description": "Hands-on instructor and part-time practitioner delivering corporate/personal tax computations, statutory filing preparation, and automated Microsoft Excel dashboards and financial models.",
+      "featured": false
+    }
+  ],
+  "skills": [
+    {
+      "group": "Accounting & Account Management",
+      "items": [
+        { "name": "Financial Reporting & IFRS Statements", "level": 96 },
+        { "name": "Client Portfolio & Account Management", "level": 95 },
+        { "name": "General Ledger & Bank Reconciliations", "level": 98 },
+        { "name": "Payroll, Payables & Audit Readiness", "level": 94 }
+      ]
+    },
+    {
+      "group": "Taxation & Microsoft Excel Mastery",
+      "items": [
+        { "name": "Corporate, VAT, WHT & Personal Tax Prep", "level": 95 },
+        { "name": "Advanced Excel Formulas, XLOOKUP & Pivot Tables", "level": 98 },
+        { "name": "Dynamic 3-Statement Financial Modeling", "level": 94 },
+        { "name": "Executive KPI Dashboards & Data Automation", "level": 93 }
+      ]
+    },
+    {
+      "group": "Full-Stack Software Development",
+      "items": [
+        { "name": "Semantic HTML5 & WCAG Accessibility", "level": 92 },
+        { "name": "Responsive CSS3 Architecture & UI/UX", "level": 90 },
+        { "name": "Modern Vanilla JavaScript & Caching/PWA", "level": 91 },
+        { "name": "Python Backend APIs & SQLite Databases", "level": 92 }
+      ]
+    }
+  ],
+  "services": [
+    {
+      "id": "service-accounting",
+      "slug": "accounting",
+      "category": "Part-Time Client Service",
+      "title": "Accounting & Bookkeeping",
+      "subtitle": "Accurate, audit-ready financial records for SMEs, startups, and busy executives.",
+      "engagement_model": "Part-Time Monthly Retainer or Project",
+      "turnaround": "Weekly / Monthly Close",
+      "description": "End-to-end external accounting support tailored for growing businesses that need executive-level financial oversight without the cost of a full-time finance department.",
+      "deliverables": [
+        "Monthly financial statements (Income Statement, Balance Sheet, Cash Flow)",
+        "General ledger maintenance, journal entries, and bank reconciliations",
+        "Accounts payable/receivable tracking and aging schedules",
+        "Payroll schedules, statutory deductions, and audit preparation packs"
+      ]
+    },
+    {
+      "id": "service-excel",
+      "slug": "excel",
+      "category": "Part-Time Client Service",
+      "title": "Excel Automation & Financial Modeling",
+      "subtitle": "Transform error-prone spreadsheets into fast, executive-ready decision systems.",
+      "engagement_model": "Fixed-Scope Project or Hourly Consulting",
+      "turnaround": "3 - 10 Business Days",
+      "description": "Custom-engineered Microsoft Excel workbooks designed for accuracy, speed, and easy maintenance—eliminating repetitive manual copy-paste routines.",
+      "deliverables": [
+        "Automated financial dashboards with interactive slicers and KPI scorecards",
+        "3-statement budgets, cash flow forecasts, and variance analysis models",
+        "Automated reconciliation templates and multi-sheet data consolidation",
+        "Spreadsheet audit, formula optimization, and error-proof data validation"
+      ]
+    },
+    {
+      "id": "service-tax",
+      "slug": "tax",
+      "category": "Part-Time Client Service",
+      "title": "Tax Computation, Filing & Advisory",
+      "subtitle": "Proactive compliance and clear statutory schedules to keep your business penalty-free.",
+      "engagement_model": "Quarterly / Annual Filing or Advisory Retainer",
+      "turnaround": "48 - 72 Hours Standard Prep",
+      "description": "Structured part-time tax support covering computation, documentation, filing preparation, and compliance reviews for individuals, contractors, and corporate entities.",
+      "deliverables": [
+        "Corporate income tax, VAT, and withholding tax computation schedules",
+        "Personal income tax / PAYE filings and statutory compliance calendars",
+        "Pre-audit tax health checks and reconciliation against ledger records",
+        "Clear management briefs on allowable deductions and tax planning"
+      ]
+    },
+    {
+      "id": "service-fullstack",
+      "slug": "fullstack",
+      "category": "Technology & Digital Finance",
+      "title": "Full-Stack Business & Financial Web Apps",
+      "subtitle": "Clean, lightweight web tools built with HTML, CSS, JavaScript, and Python.",
+      "engagement_model": "Milestone-Based Project",
+      "turnaround": "2 - 4 Weeks",
+      "description": "Leveraging my Coursera Microsoft Full-Stack Developer training to build secure, responsive client portals, local data trackers, invoice/tax utilities, and management dashboards.",
+      "deliverables": [
+        "Responsive, WCAG-accessible web interfaces with zero bloat",
+        "Python REST API backends with local SQLite data storage",
+        "Multi-layer HTTP and browser caching for near-instant load times",
+        "Complete technical documentation and handover training"
+      ]
+    }
+  ],
+  "courses": [
+    {
+      "id": "course-excel",
+      "slug": "excel-training",
+      "track": "Excel Mastery",
+      "level": "Beginner to Advanced",
+      "duration": "4 Weeks (Evening / Weekend Cohorts)",
+      "format": "Live Online, 1-on-1 Coaching, or Corporate Workshop",
+      "title": "Practical Microsoft Excel for Finance & Business",
+      "summary": "Master real-world spreadsheet engineering from foundational formulas to automated executive dashboards and financial modeling.",
+      "modules": [
+        "Module 1: Structured Tables, Logical Functions (IF/IFS), and Data Hygiene",
+        "Module 2: Lookup Mastery (XLOOKUP, INDEX/MATCH) and Dynamic Arrays",
+        "Module 3: PivotTables, Power Query Basics, and Automated Reconciliations",
+        "Module 4: Building an Interactive Executive KPI & Budget Dashboard"
+      ],
+      "outcome": "Graduates leave with 3 portfolio-ready Excel models and shortcut workflows that cut reporting time by over 50%."
+    },
+    {
+      "id": "course-accounting",
+      "slug": "accounting-training",
+      "track": "Accounting Fundamentals & Practice",
+      "level": "Foundational to Intermediate",
+      "duration": "6 Weeks (Part-Time Practical Track)",
+      "format": "Guided Case Studies + Practical Ledger Labs",
+      "title": "Applied Accounting & Financial Statement Preparation",
+      "summary": "Learn practical double-entry bookkeeping, trial balances, adjustments, and full financial statement preparation from source documents.",
+      "modules": [
+        "Module 1: Accounting Principles, Chart of Accounts & Double-Entry Mastery",
+        "Module 2: Source Documents, Journals, Ledgers & Bank Reconciliations",
+        "Module 3: Accruals, Prepayments, Depreciation & Trial Balance Adjustments",
+        "Module 4: Preparing Management Accounts & IFRS-Aligned Financial Statements"
+      ],
+      "outcome": "Ideal for junior accountants, business owners, and career switchers seeking job-ready accounting competence."
+    },
+    {
+      "id": "course-tax",
+      "slug": "tax-training",
+      "track": "Tax Practice & Compliance",
+      "level": "Practical Professional Track",
+      "duration": "4 Weeks (Case-Based Workshop)",
+      "format": "Interactive Seminars + Computation Templates",
+      "title": "Applied Business & Personal Tax Computation",
+      "summary": "Demystify tax computations, statutory schedules, VAT/WHT reconciliations, and filing readiness with real business scenarios.",
+      "modules": [
+        "Module 1: Tax Framework Essentials, Registration & Statutory Deadlines",
+        "Module 2: VAT, Withholding Tax (WHT), and PAYE Practical Schedules",
+        "Module 3: Corporate Income Tax Computation & Capital Allowance Workings",
+        "Module 4: Tax Audit Documentation, Reconciliation & Compliance Controls"
+      ],
+      "outcome": "Participants gain reusable Excel tax computation workbooks and confidence managing real compliance cycles."
+    }
+  ],
+  "projects": [
+    {
+      "id": "proj-sme-ledger",
+      "category": "Accounting & Tax",
+      "title": "SME Monthly Close & Tax Compliance Framework",
+      "client_type": "Multi-Branch Retail & Distribution Client",
+      "year": "2026",
+      "summary": "Redesigned monthly bookkeeping close and tax filing schedule for a growing retail business, reducing close time from 18 days to 5 business days.",
+      "problem": "Disconnected sales spreadsheets, overdue bank reconciliations, and last-minute VAT/WHT filings caused recurring compliance penalties and unclear cash flow visibility.",
+      "solution": "Implemented a standardized Chart of Accounts, automated Excel bank-to-ledger reconciliation templates, and a 12-month statutory tax calendar with pre-filing sign-off checklists.",
+      "impact": [
+        "72% faster monthly financial close cycle",
+        "Zero late tax filing penalties across 4 consecutive quarters",
+        "Clear monthly P&L and cash runway visibility for management"
+      ],
+      "stack": ["IFRS Financial Reporting", "Tax Compliance", "Excel Reconciliations", "Internal Controls"]
+    },
+    {
+      "id": "proj-excel-dashboard",
+      "category": "Excel Models",
+      "title": "Automated 3-Statement Budget & KPI Command Center",
+      "client_type": "Service & Consulting Enterprise",
+      "year": "2026",
+      "summary": "Engineered a dynamic Microsoft Excel financial model integrating budget vs. actual tracking, cash flow sensitivity, and department KPI dashboards.",
+      "problem": "Executive leadership spent 12+ hours weekly manually consolidating regional spreadsheets prone to broken formulas and version conflicts.",
+      "solution": "Built a single-source-of-truth Excel workbook featuring locked assumption tables, XLOOKUP/SUMIFS engines, automated variance alerts, and one-click printable board summaries.",
+      "impact": [
+        "Saved 45+ staff hours per month in manual consolidation",
+        "Eliminated formula discrepancies with structured validation rules",
+        "Adopted as the standard quarterly board reporting pack"
+      ],
+      "stack": ["Microsoft Excel", "Dynamic Financial Modeling", "Pivot Dashboards", "Variance Analytics"]
+    },
+    {
+      "id": "proj-fullstack-portal",
+      "category": "Full-Stack Engineering",
+      "title": "Executive Account Manager Portfolio & Client Hub",
+      "client_type": "Coursera Microsoft Full-Stack Capstone & Production Launch",
+      "year": "December 2026",
+      "summary": "Architected a zero-dependency full-stack web application using HTML5, CSS3, Vanilla JS, and Python with local SQLite storage and multi-layer caching.",
+      "problem": "Needed a fast, accessible, self-hosted portfolio and client intake platform capable of storing inquiries locally and remaining responsive even under intermittent connectivity.",
+      "solution": "Built a modular 3-tier system featuring a threaded Python HTTP/REST server, SQLite3 database, in-memory TTL + ETag/304 server cache, Service Worker offline support, and interactive estimator.",
+      "impact": [
+        "Sub-20ms cached API responses via ETag & TTL memory caching",
+        "100% WCAG 2.1 AA keyboard-navigable multi-level architecture",
+        "Zero third-party framework lock-in for effortless maintenance"
+      ],
+      "stack": ["HTML5", "CSS3", "JavaScript (ES6+)", "Python 3", "SQLite3", "Service Worker"]
+    },
+    {
+      "id": "proj-tax-academy",
+      "category": "Accounting & Tax",
+      "title": "Corporate Finance Team Excel & Tax Upskilling Program",
+      "client_type": "18-Person Operations & Accounts Team",
+      "year": "2026",
+      "summary": "Designed and delivered a structured 4-week hands-on training curriculum in practical Excel automation, bookkeeping controls, and tax schedule preparation.",
+      "problem": "Junior finance staff relied on repetitive manual entry and struggled to prepare accurate VAT and withholding tax schedules ahead of monthly deadlines.",
+      "solution": "Created modular training guides, realistic practice ledgers, and guided weekly labs tailored directly to the company's actual reporting templates.",
+      "impact": [
+        "94% participant assessment score on practical Excel & tax tests",
+        "Cut monthly schedule preparation errors by over 60%",
+        "Created reusable internal SOP templates for new hires"
+      ],
+      "stack": ["Excel Instruction", "Accounting Training", "Tax Workshops", "Curriculum Design"]
+    }
+  ],
+  "testimonials": [
+    {
+      "id": "test-1",
+      "quote": "He restructured our monthly books and built an Excel cash-flow model that our directors actually enjoy reading. Having an accountant who also understands software systems is a rare advantage.",
+      "author": "Operations Director",
+      "organization": "Commercial Distribution Client"
+    },
+    {
+      "id": "test-2",
+      "quote": "His Excel and Tax classes are clear, patient, and immediately practical. Every single formula and computation schedule we practiced applied directly to my work the very next week.",
+      "author": "Finance Associate",
+      "organization": "Excel & Tax Cohort Graduate"
+    },
+    {
+      "id": "test-3",
+      "quote": "Reliable part-time accounting support with corporate-grade discipline. Our tax schedules were reconciled ahead of schedule with complete supporting documentation.",
+      "author": "Managing Partner",
+      "organization": "Professional Services SME"
+    }
+  ]
+}

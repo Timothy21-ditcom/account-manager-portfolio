@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" role="img" aria-label="Timco Portfolio Monogram">
+  <defs>
+    <linearGradient id="bg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#5B21B6" />
+      <stop offset="100%" stop-color="#7C3AED" />
+    </linearGradient>
+  </defs>
+  <rect width="64" height="64" rx="16" fill="url(#bg)" />
+  <rect x="4" y="4" width="56" height="56" rx="13" fill="none" stroke="#DDD6FE" stroke-width="2" opacity="0.7" />
+  <path d="M16 22h18v4.5h-6.5V44h-5V26.5H16V22z" fill="#FFFFFF" />
+  <path d="M47.5 39.2c-1.8 3.2-5 5.1-8.9 5.1-6.2 0-10.6-4.5-10.6-11.2 0-6.8 4.5-11.4 10.7-11.4 3.8 0 6.9 1.7 8.6 4.7l-4.2 2.4c-.9-1.6-2.5-2.6-4.4-2.6-3.4 0-5.7 2.7-5.7 6.9 0 4.1 2.3 6.8 5.7 6.8 2 0 3.7-1 4.6-2.8l4.2 2.1z" fill="#F3E8FF" />
+</svg>

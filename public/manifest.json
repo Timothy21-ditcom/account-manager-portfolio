@@ -1,0 +1,16 @@
+{
+  "name": "Timothy O. (Timco) — Account Manager & Microsoft Full-Stack Developer",
+  "short_name": "Timco Portfolio",
+  "description": "Portfolio, part-time Accounting/Excel/Tax client services, and Training Academy for our Account Manager & Certified Microsoft Full-Stack Developer.",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#F8F7FC",
+  "theme_color": "#7C3AED",
+  "icons": [
+    {
+      "src": "/favicon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml"
+    }
+  ]
+}

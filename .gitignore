@@ -1,0 +1,20 @@
+# Python bytecode and caches
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Local SQLite database runtime files (auto-created & seeded from data/seed_data.json)
+data/portfolio.db
+data/portfolio.db-shm
+data/portfolio.db-wal
+data/portfolio_backup_*.db
+
+# Exports and temporary files
+*.csv
+.env
+
+# OS & editor files
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
